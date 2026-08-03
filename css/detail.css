@@ -1,0 +1,179 @@
+.backBtn{cursor: pointer; opacity: .9; transition: opacity .3s;}
+.backBtn:hover{opacity: 1;}
+.backBtn svg{transform: translateY(1px); transition: all .3s;}
+.backBtn:hover svg{transform: translate(-3px,1px);}
+@media(max-width:1500px){
+  .backBtn{font-size: 1.2em;}
+}
+@media(max-width:900px){
+  .detailOverview .inner{padding:4em var(--pad-lr);}
+  .backBtn{font-size: 1.4em;}
+  .backBtn svg{transform: translateY(1px); transition: all .3s;}
+  .backBtn:hover svg{transform: translate(-2px,1px);}
+}
+
+.detailHero { position:relative; width:100%; height:100dvh; overflow:hidden; display:flex; align-items:flex-end; }
+.detailHeroImg { position:absolute; inset:0; }
+.detailHeroImg img { width:100%; height:100%; object-fit:cover; }
+.detailHeroOverlay { position:absolute; inset:0; background:linear-gradient(to top, rgba(8,9,13,.96) 0%,rgba(8,9,13,.6) 40%, rgba(8,9,13,.1) 80%);}
+.detailHeroContent { position:relative; z-index:2; padding:0 var(--pad-lr) 5em; width:100%; }
+.detailTitle {font-family:var(--fontMono); font-size:clamp(3em,10vw,6em); line-height:.9; color:var(--white); letter-spacing:1px; margin-bottom:.3em; font-weight: 800;}
+.detailSub {font-size:.82em; color:rgba(255,255,255,.4); text-transform:uppercase; opacity: 0; transform: translateY(16px); animation: fadeUp 0.6s ease 0.4s forwards;}
+.detailBtn{border: 1px solid var(--muted); padding: .5em 1.2em .5em 1.4em; border-radius: 5em; background: transparent; color:rgba(255,255,255,.4); margin-top: 1.5em; font-size: .85em; display: flex; align-items: center; transition: all .5s;}
+.detailBtn .linkIcon{transition: all .5s;}
+.detailBtn:hover{border-color: var(--accent); color: var(--accent);}
+.detailBtn:hover .linkIcon{color: var(--accent);}
+.detailHero .metaValue{margin-bottom: 20px; opacity: 0; transform: translateY(16px); animation: fadeUp 0.6s ease 0.2s forwards;}
+.detailHero .metaValue .metaTag{margin:2px 8px 2px 0; background:rgba(58,85,255,.7); color: #fff; font-size: .9em;}
+.detailOverview { background:var(--bg2); }
+.detailOverview .inner { padding:6em var(--pad-lr); display:grid; grid-template-columns:1fr 500px; gap:6em; align-items:start; }
+.overviewDesc{font-size:1em; color:rgba(255,255,255,.7); font-weight:300; line-height: 2.2; margin-top: 1em;}
+.overviewMeta{display:flex; flex-direction:column; }
+.metaItem { padding:1.2em 0; border-bottom:1px solid var(--cardBorder); }
+.metaItem:first-child { border-top:1px solid var(--cardBorder); }
+.metaLabel { font-family:var(--fontMono); font-size:.65em; color:var(--accent); text-transform:uppercase; margin-bottom:.5em; }
+.metaValue { font-size:.85em; color:rgba(255,255,255,.75); line-height:1.7; }
+.metaTag { display:inline-block; margin:2px 4px 2px 0; background:rgba(58,85,255,.12); border:1px solid rgba(58,85,255,.25); color:var(--accentLight); font-family:var(--fontMono); font-size:.8em; padding:3px 10px; border-radius:100px; }
+
+@media(max-width:1200px){
+  .detailOverview .inner{padding: 5em var(--pad-lr); grid-template-columns:1fr; gap:3em;}
+  .overviewDesc{line-height: 2;}
+}
+@media(max-width:900px){
+  .detailOverview .inner{padding:4em var(--pad-lr); }
+}
+
+/* 공통 섹션 블록 */
+.capBlock .inner{padding:4em var(--pad-lr);}
+.capBlock:first-of-type .inner{padding-top: 8em;}
+.capBlock:last-of-type .inner{padding-bottom: 8em;}
+@media(max-width:900px){
+  .capBlock .inner{padding:2.5em var(--pad-lr); }
+  .capBlock:first-of-type .inner{padding-top: 5em;}
+  .capBlock:last-of-type .inner{padding-bottom: 5em;}
+}
+
+/* 섹션 헤더 */
+.secHead { margin-bottom:2.5em; }
+.secNum {font-weight: 900; font-size:.75em; letter-spacing:3px; color:var(--accent);  margin-bottom:.8em; opacity: .8; }
+.secTitle {font-size:clamp(1.6em,3vw,2.2em); font-weight: 600; color:var(--white); margin-bottom:.7em; }
+.secDesc { font-size:.88em; line-height:1.85; color:rgba(255,255,255,.58); font-weight:300; }
+
+/* 이미지 */
+.capImg{width: 100%; height: auto; overflow:hidden; border-radius:var(--radius); border:1px solid var(--cardBorder); display:block;}
+.capImg img{width:100%; display:block;}
+.capImgLabel { margin-top:1em; font-family:var(--fontMono); font-size:.72em; color:var(--muted); }
+.chatbotImg{display: flex; align-items: flex-end; gap: 1em;}
+.chatbotImg .iconImg{width: 150px; height: 150px;}
+.chatbotImg .iconImg img{width: 100%; height: 100%; object-fit: contain;}
+.mainCapImg{height: 800px; position: relative; overflow: hidden;}
+.mainCapImg img{position: absolute; top: 0; left: 0; width: 100%; animation-play-state: paused; height: auto; min-height: 120%;}
+.mainCapImg.play.fv1 img{animation: flowVertical 12s linear infinite;}
+.mainCapImg.play.fv2 img{animation: flowVertical 8s linear infinite;}
+.mainCapImg.play.fv3 img{animation: flowVertical 5s linear infinite;}
+.mainCapImg.play.fv4 img{animation: flowVertical 25s linear infinite;}
+.mainCapImg:hover img {transform:scale(1);}
+.mainCapImg.play img{animation-play-state: running;}
+.detailImgWrap{max-width: 1000px; margin: 0 auto;}
+.pngImg{border: none;}
+
+@keyframes flowVertical {
+  5% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(calc(-100% + 800px));
+  }
+}
+@media(max-width:1400px){
+  .mainCapImg {height: 600px;}
+  @keyframes flowVertical {
+    5% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(calc(-100% + 600px));
+    }
+  }
+}
+@media(max-width:1200px){
+  .mainCapImg {height: 500px;}
+  .chatbotImg{gap: .5em;}
+  .chatbotImg .iconImg{width: 120px; height: 120px;}
+  @keyframes flowVertical {
+    5% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(calc(-100% + 500px));
+    }
+  }
+}
+@media(max-width:900px){
+  .mainCapImg {height: 350px;}
+  @keyframes flowVertical {
+    5% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(calc(-100% + 350px));
+    }
+  }
+}
+@media(max-width:600px){
+  .mainCapImg {height: 200px;}
+  @keyframes flowVertical {
+    5% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(calc(-100% + 200px));
+    }
+  }
+}
+/* ===== 레이아웃 변형 ===== */
+/* 텍스트 + 이미지 좌우 */
+.layoutSplit{display:grid; grid-template-columns:1fr 1fr; gap:4em; align-items:center; }
+.layoutSplit.reverse { direction:rtl; }
+.layoutSplit.reverse > * { direction:ltr; }
+.layoutSplit:has(.mobileCapImg){grid-template-columns: 1fr 500px; gap: 15em; max-width: 1400px; margin: 0 auto;}
+.layoutSplit:has(.chatbotImg){grid-template-columns: 1fr 600px; }
+.splitText { display:flex; flex-direction:column; gap:1em;}
+
+@media(max-width:1500px){
+  .layoutSplit:has(.mobileCapImg){grid-template-columns: 1fr 400px; gap: 10em;}
+  .layoutSplit:has(.chatbotImg){grid-template-columns: 1fr 500px;}
+}
+@media(max-width:1200px){
+  .layoutSplit:has(.mobileCapImg){grid-template-columns: 1fr 30%; gap: 5em;}
+  .layoutSplit:has(.chatbotImg){grid-template-columns: 1fr calc(30% + 100px);}
+}
+@media(max-width:900px){
+  .layoutSplit{ grid-template-columns:1fr; gap:2em; }
+  .layoutSplit:has(.mobileCapImg){grid-template-columns: 1fr 40%; gap: 2em;}
+}
+@media(max-width:720px){
+  .layoutSplit:has(.mobileCapImg){grid-template-columns: 1fr; gap: 2em;}
+}
+/* 2컬럼 이미지 */
+.layout1col{display: grid; grid-template-columns: 1fr; gap: 1.4em;}
+.layout2col{display:grid; grid-template-columns:1fr 1fr; gap:1.4em;}
+
+@media(max-width:900px){
+  .layout2col{grid-template-columns: 1fr; gap: 2em;}
+}
+
+/* 하이라이트 포인트 카드 */
+.pointCards { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2em; margin-top:2.5em; }
+.pointCard { background:var(--cardBg); border:1px solid var(--cardBorder); border-radius:var(--radius); padding:1.8em; transition:border-color .3s; }
+.pointCard:hover { border-color:rgba(58,85,255,.3); }
+.pointCardNum { font-family:var(--fontDisplay); font-size:2em; color:var(--accent); opacity:.5; line-height:1; margin-bottom:.5em; }
+.pointCardTitle {font-size:1em; font-weight: 600; color:var(--white); margin-bottom:.7em; }
+.pointCardDesc { font-size:.82em; line-height:1.75; color:rgba(255,255,255,.5); }
+
+@media(max-width:900px){
+  .pointCards { grid-template-columns:1fr; }
+}
+
+/* ===== 스크롤 유도 ===== */
+.scrollGuide{bottom: 1.5em;}
